@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  porto-3d:
+    build: .
+    container_name: porto-portfolio
+    restart: unless-stopped
+    ports:
+      - "2000:2000"   # Host port 2000 → Container port 2000
+    environment:
+      - VITE_GEMINI_API_KEY=AIzaSyBM_EDgQkop-pj40rUIAb6SEIDpXEyY9kc
+      - VITE_EMAILJS_SERVICE_ID=service_5or63c7
+      - VITE_EMAILJS_TEMPLATE_ID=template_n0k18ax
+      - VITE_EMAILJS_PUBLIC_KEY=6AY5Q6Co2gqeyR0Uj
